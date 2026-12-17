@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estoque Doméstico</title><meta name="theme-color" content="#1f3a5f">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon.svg">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body>
+<header><strong>Estoque Doméstico</strong><span><button class="link" id="senha">Alterar senha</button><button class="link" id="sair">Sair</button></span></header>
+<div id="faixa" class="faixa" hidden><span>Acessando: <b id="faixaNome"></b></span><button class="link" id="sairCasa">Sair da casa</button></div>
+<main id="view" aria-live="polite"></main>
+<nav id="nav"><button data-v="painel">Início</button><button data-v="produtos">Produtos</button><button data-v="compras">Compras</button><button data-v="validade">Validade</button><button data-v="historico">Histórico</button><button data-v="casas" id="navCasas" hidden>Casas</button><button data-v="usuarios" id="navUsr" hidden>Pessoas</button></nav>
+<dialog id="dlg"><form id="frm" method="dialog"><h2 id="dlgTitulo"></h2><p id="dlgIntro" class="dica"></p><div id="campos"></div>
+<div class="acoes"><button type="button" class="link" id="cancelar">Cancelar</button><button class="btn">Salvar</button></div></form></dialog>
+<div id="toast" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/utils.js"></script>
+<script src="js/produtos.js"></script><script src="js/estoque.js"></script><script src="js/compras.js"></script>
+<script src="js/casas.js"></script><script src="js/validade.js"></script><script src="js/historico.js"></script><script src="js/usuarios.js"></script><script src="js/dashboard.js"></script>
+</body></html>

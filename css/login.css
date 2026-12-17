@@ -1,0 +1,3 @@
+body.login { display:grid; place-items:center; min-height:100vh; padding:0; }
+body.login main { width:100%; max-width:380px; background:#fff; border-radius:14px; padding:24px; }
+body.login .btn { width:100%; } #msg { color:#b33; min-height:1.4em; }

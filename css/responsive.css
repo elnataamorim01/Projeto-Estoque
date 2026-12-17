@@ -1,0 +1,7 @@
+@media (min-width: 900px) {
+  body { padding:0 0 0 200px; }
+  header { margin-left:-200px; }
+  nav { top:52px; right:auto; bottom:0; width:200px; flex-direction:column; border-top:0; border-right:1px solid var(--borda); }
+  nav button { flex:none; text-align:left; padding:0 20px; } nav button.on { box-shadow:inset 3px 0 var(--tinta); }
+  .grade { grid-template-columns:repeat(3,1fr); } #toast { left:50%; right:auto; transform:translateX(-50%); bottom:24px; }
+}

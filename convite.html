@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convite · Estoque Doméstico</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/login.css"></head>
+<body class="login"><main><h1>Você foi convidado</h1>
+<form id="f"><label>Seu nome<input id="nome" required></label>
+<label>Crie uma senha (mín. 8 caracteres)<input id="senha" type="password" minlength="8" autocomplete="new-password" required></label>
+<button class="btn">Entrar na casa</button><p id="msg" role="alert"></p></form></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/utils.js"></script><script src="js/auth.js"></script>
+<script>ativarOlhos(); $('#f').onsubmit = aceitarConvite;</script></body></html>

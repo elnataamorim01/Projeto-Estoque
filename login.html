@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrar · Estoque Doméstico</title><link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/login.css"></head>
+<body class="login"><main>
+<h1>Estoque Doméstico</h1>
+<form id="f"><label>Usuário<input id="email" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" required></label>
+<label>Senha<input id="senha" type="password" autocomplete="current-password" required></label>
+<button class="btn">Entrar</button>
+<p id="msg" role="alert"></p></form></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script><script src="js/supabase.js"></script><script src="js/utils.js"></script><script src="js/auth.js"></script>
+<script>ativarOlhos(); $('#f').onsubmit = entrar;</script></body></html>
